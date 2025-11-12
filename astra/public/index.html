@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Flash — Upgrade with Technology</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <div class="logo">☄️</div>
+        <div class="brand-text">
+          <h1>Flash</h1>
+          <div class="subtitle">Upgrade with Technology</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="left">
+        <div class="card input-card">
+          <label for="prompt" class="label">Prompt</label>
+          <textarea
+            id="prompt"
+            placeholder="Describe your scene — subject, style, lighting..."
+            rows="4"
+          >
+anime portrait, cinematic lighting</textarea
+          >
+
+          <div class="controls">
+            <button id="generate" class="btn primary">Generate</button>
+            <button id="reset" class="btn">Reset</button>
+          </div>
+
+          <div class="hint">
+            Tip: add <em>cinematic, bokeh, film grain, 4k</em> for richer
+            results.
+          </div>
+        </div>
+
+        <div class="card learning-card">
+          <h3>Learning Your Style</h3>
+          <p class="muted">
+            Adapting to your creative voice based on 3 interactions
+          </p>
+        </div>
+      </section>
+
+      <section class="right">
+        <div class="card preview-card">
+          <h2>Preview</h2>
+          <div class="preview-box" id="previewBox">
+            <div class="placeholder">No image yet — click Generate</div>
+            <img id="preview" src="" alt="Preview" style="display: none" />
+          </div>
+          <a
+            id="download"
+            class="btn download"
+            href="#"
+            download="auryon.png"
+            style="display: none"
+            >Download Image</a
+          >
+        </div>
+
+        <div class="card response-card" id="responseCard" style="display: none">
+          <div class="response-header">
+            <span class="chip">AI RESPONSE</span
+            ><span class="style-tag">Cinematic</span>
+          </div>
+          <div class="response-body" id="responseBody"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
