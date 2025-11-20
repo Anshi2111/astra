@@ -59,10 +59,10 @@ Astra/
 ## ⚙️ Setup Instructions (Local)
 
 ### 1️⃣ Clone the Repository
-``
+```
 git clone (https://github.com/Anshi2111/astra)
 cd astra
-
+```
 ### 2️⃣ Install Dependencies
 ```
 npm install
